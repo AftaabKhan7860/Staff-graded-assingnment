@@ -1,0 +1,9 @@
+com\example\Staff\graded\assingment\dto\StudentCourseDTO.class
+com\example\Staff\graded\assingment\controller\StudentController.class
+com\example\Staff\graded\assingment\model\Student.class
+com\example\Staff\graded\assingment\service\StudentService.class
+com\example\Staff\graded\assingment\repository\StudentRepository.class
+com\example\Staff\graded\assingment\StaffGradedAssingmentApplication.class
+com\example\Staff\graded\assingment\repository\CourseRepository.class
+com\example\Staff\graded\assingment\model\Course.class
+com\example\Staff\graded\assingment\service\CourseService.class
